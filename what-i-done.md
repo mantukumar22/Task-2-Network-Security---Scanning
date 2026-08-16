@@ -8,11 +8,11 @@ notes, screenshots, and exercises.
 
 | Repo | Topic | Status |
 |---|---|---|
-| [Reconnaissance](https://github.com/mantukumar22/Reconnaissance-notes.git) | Passive recon (Whois, Nslookup, Google Dorking, Shodan) and active recon (ping sweep, banner grabbing) | ✅ Complete |
-| [Nmap-scanning](https://github.com/mantukumar22/Nmap-scanning-notes.git) | Port & service scanning, TCP/UDP scans (-sS, -sU), service version detection (-sV), OS detection (-O), scan reports | ✅ Complete |
-| [Vulnerability-scanning](https://github.com/mantukumar22/Vulnerability-scanning-notes.git) | OpenVAS/Nessus Essentials setup, scanning Metasploitable2, analyzing Critical/High/Medium/Low findings | ✅ Complete |
-| [Packet-analysis](https://github.com/mantukumar22/Packet-analysis-notes.git) | Wireshark capture of HTTP/FTP/DNS traffic, filtering FTP credentials, SYN flood analysis with hping3 | ✅ Complete |
-| [Firewall-basics](https://github.com/mantukumar22/Firewall-basics-notes.git) | iptables allow/deny rules, blocking port scan attempts | ✅ Complete |
+| [Reconnaissance](https://github.com/mantukumar22/01-Reconn) | Passive recon (Whois, Nslookup, Google Dorking, Shodan) and active recon (ping sweep, banner grabbing) | ✅ Complete |
+| [Nmap-scanning](https://github.com/mantukumar22/02-scanning-network/blob/main/05-nmap-mastery.md) | Port & service scanning, TCP/UDP scans (-sS, -sU), service version detection (-sV), OS detection (-O), scan reports | ✅ Complete |
+| [Vulnerability-scanning](https://github.com/mantukumar22/02-scanning-network) | OpenVAS/Nessus Essentials setup, scanning Metasploitable2, analyzing Critical/High/Medium/Low findings | ✅ Complete |
+| [Packet-analysis](https://github.com/mantukumar22/02-scanning-network) | Wireshark capture of HTTP/FTP/DNS traffic, filtering FTP credentials, SYN flood analysis with hping3 | ✅ Complete |
+| [Firewall-basics](https://github.com/mantukumar22/02-scanning-network/blob/main/07-firewall-evasion.md) | iptables allow/deny rules, blocking port scan attempts | ✅ Complete |
 
 ## 🧠 What I'm Building Toward
 
